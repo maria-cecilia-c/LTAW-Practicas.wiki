@@ -9,8 +9,8 @@
 Nombre completo:
 
 ### Educación
-    *  ESO/BACHILLERATO: IES Emperatriz María de Austria
-    *  UNIVERSIDAD: Universidad Rey Juan Carlos
+* **ESO/BACHILLERATO**: IES Emperatriz María de Austria
+* **UNIVERSIDAD**: Universidad Rey Juan Carlos
 
 ### Intereses
 ### Experiencia
