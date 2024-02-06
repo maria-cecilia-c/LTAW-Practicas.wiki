@@ -29,3 +29,4 @@ Nombre: María Cecilia Campos Torre
 
 
 ## Imágenes
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P0/Paul-Thin-OT.jpg?raw=true)
