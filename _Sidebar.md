@@ -1,6 +1,6 @@
 Situar aqui el enlace de la página principal
 
-#Documentación
+# Documentación
 
 * Práctica 1
 * Práctica 2
