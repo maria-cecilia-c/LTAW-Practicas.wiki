@@ -3,7 +3,7 @@ Aquí voy a documentar mis prácticas realizadas en esta asignatura
 
 
 ## Contenido
-* Breve CV sobre mi
+* [Breve CV sobre mi](https://github.com/maria-cecilia-c/LTAW-Practicas/wiki#cv)
 * Descripción técnica del equipo utilizado.
 * Enlaces
 * Licencia
