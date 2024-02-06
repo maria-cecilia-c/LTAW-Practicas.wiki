@@ -6,7 +6,7 @@
 
 
 ## CV
-Nombre completo:
+### DATOS PERSONALES:
 
 ### Educación
 * **ESO/BACHILLERATO**: IES Emperatriz María de Austria
