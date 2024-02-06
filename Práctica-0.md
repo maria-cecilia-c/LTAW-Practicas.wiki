@@ -8,6 +8,10 @@
 ## CV
 ### DATOS PERSONALES:
 Nombre: María Cecilia Campos Torre
+Redes Sociales:
+* linkedin: 
+* Instagram:
+* InfoJobs: 
 
 ### Educación
 * **ESO/BACHILLERATO**: IES Emperatriz María de Austria
