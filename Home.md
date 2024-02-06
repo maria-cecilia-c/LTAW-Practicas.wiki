@@ -2,7 +2,7 @@
 Aquí voy a documentar todas las prácticas que realice en la asignatura LTAW.
 
 ## ENLACES PRÁCTICAS:
-* Práctica 0
+* [Práctica 0](https://github.com/maria-cecilia-c/LTAW-Practicas/wiki/Pr%C3%A1ctica-0)
 * Práctica 1
 * Práctica 2
 * Práctica 3
