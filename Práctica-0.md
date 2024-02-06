@@ -14,7 +14,8 @@ Nombre: María Cecilia Campos Torre
 * **UNIVERSIDAD**: Universidad Rey Juan Carlos
 
 ### Intereses
-### Experiencia
+### Experiencia laboral
+* Desarrolladora de Frontend en prácticas en NTT DATA
 
 ## Descripción técnica
 
