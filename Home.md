@@ -2,21 +2,6 @@
 Aquí voy a documentar mis prácticas realizadas en esta asignatura
 
 
-## Contenido
-* [Breve CV sobre mi](https://github.com/maria-cecilia-c/LTAW-Practicas/wiki#cv)
-* [Equipo Utilizado](https://github.com/maria-cecilia-c/LTAW-Practicas/wiki#descripci%C3%B3n-t%C3%A9cnica)
-* [Enlaces](https://github.com/maria-cecilia-c/LTAW-Practicas/wiki#enlaces)
-* [Licencia](https://github.com/maria-cecilia-c/LTAW-Practicas/wiki#licencia)
-
-
-## CV
-
-## Descripción técnica
-
-## Enlaces
-
-## Licencia
-
 
 ## POR HACER:
 *  Portada o cabecera general (para saber en qué lugar de la wiki estamos)
