@@ -1,9 +1,24 @@
 # Bienvenido a mi WIKI de la asignatura LTAW
 Aquí voy a documentar mis prácticas realizadas en esta asignatura
 
-## POR HACER:
-Crea la wiki asociada a tu repositorio LTAW-Practicas. La página principal de esta wiki deberá contener la siguiente información, divida en apartados independientes:
 
+## Contenido
+* Breve CV sobre mi
+* Descripción técnica del equipo utilizado.
+* Enlaces
+* Licencia
+
+
+## CV
+
+## Descripción técnica
+
+## Enlaces
+
+## Licencia
+
+
+## POR HACER:
 *  Portada o cabecera general (para saber en qué lugar de la wiki estamos)
 *  Índice de contenido: Enlaces a las diferentes secciones de la página principal
 *  Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
