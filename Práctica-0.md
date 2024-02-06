@@ -8,19 +8,22 @@
 ## CV
 ### DATOS PERSONALES:
 Nombre: María Cecilia Campos Torre
+
 Redes Sociales:
-* linkedin: 
-* Instagram:
-* InfoJobs: 
+* linkedin
+* Instagram
+* InfoJobs
 
 ### Educación
 * **ESO/BACHILLERATO**: IES Emperatriz María de Austria
 * **UNIVERSIDAD**: Universidad Rey Juan Carlos
+* **VOLUNTARIADO**: Vodafone, Enseñanza de las nuevas tecnologías a personas mayores. 
 
 ### Intereses
 * algo
 * algo
 * algo
+
 ### Experiencia laboral
 * Desarrolladora de Frontend en prácticas en NTT DATA (10/11/23 - Actualidad)
 
