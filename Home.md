@@ -1,6 +1,13 @@
 # Bienvenido a mi WIKI de la asignatura LTAW
 Aquí voy a documentar todas las prácticas que realice en la asignatura LTAW.
 
+## ENLACES PRÁCTICAS:
+* Práctica 0
+* Práctica 1
+* Práctica 2
+* Práctica 3
+* Práctica 4
+* Práctica 5
 
 ## POR HACER:
 *  Portada o cabecera general (para saber en qué lugar de la wiki estamos)
