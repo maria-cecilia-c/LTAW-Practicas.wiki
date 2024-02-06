@@ -28,6 +28,26 @@ Redes Sociales:
 * Desarrolladora de Frontend en prácticas en NTT DATA (10/11/23 - Actualidad)
 
 ## Descripción técnica
+Descripción técnica del equipo utilizado para las prácticas:
+
+Hardware:
+- Computadora portátil: Dell XPS 15
+  - Procesador: Intel Core i7-9750H
+  - Memoria RAM: 16 GB DDR4
+  - Almacenamiento: SSD de 512 GB
+  - Tarjeta gráfica: NVIDIA GeForce GTX 1650
+- Monitor externo: Dell Ultrasharp U2719D
+- Impresora: HP LaserJet Pro MFP M428fdn
+
+Sistema Operativo:
+- Windows 10 Pro (versión 21H1)
+- Arquitectura: 64 bits
+
+Periféricos:
+- Teclado: Logitech K780
+- Ratón: Logitech MX Master 3
+- Altavoces: Logitech Z623
+- Interfaz de conexión: USB-C para el monitor, USB-A para el teclado y el ratón.
 
 ## Enlaces
 
