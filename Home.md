@@ -1,13 +1,5 @@
+# Bienvenido a mi WIKI de la asignatura **LTAW**
+Aquí voy a documentar mis prácticas realizadas en esta asignatura
+
 Welcome to the LTAW-Practicas wiki!
 
-ESto es una prueba
-
-EStoy escribiendo texto ... 
-# Encabezado nivel 1
-## Encabezado de nivel 2
-### Encabezado de nivel 3
-#### Encabezado de nivel 
-
-**NEGRITA**
-_CURSIVA_
-`code?`
