@@ -57,7 +57,7 @@ Periféricos:
 - Interfaz de conexión: USB-C para el monitor, USB-A para el teclado y el ratón.
 
 ## Enlaces
-
+NTT DATA: [Información sobre la empresa ](https://es.nttdata.com/)
 ## Licencia
 
 
