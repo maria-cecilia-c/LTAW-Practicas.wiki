@@ -8,6 +8,7 @@
 ## CV
 ### DATOS PERSONALES:
 Nombre: María Cecilia Campos Torre
+Edad: 22 años (27/08/2001)
 
 Redes Sociales:
 * linkedin
@@ -20,9 +21,9 @@ Redes Sociales:
 * **VOLUNTARIADO**: Vodafone, Enseñanza de las nuevas tecnologías a personas mayores. 
 
 ### Intereses
-* algo
-* algo
-* algo
+* Lectura
+* gatos
+* BTS
 
 ### Experiencia laboral
 * Desarrolladora de Frontend en prácticas en NTT DATA (10/11/23 - Actualidad)
