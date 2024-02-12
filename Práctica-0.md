@@ -24,7 +24,7 @@ Redes Sociales:
 * Lectura
 * gatos
 * BTS
-> que es esto> 
+
 ### Experiencia laboral
 * Desarrolladora de Frontend en prácticas en NTT DATA (10/11/23 - Actualidad)
 
