@@ -24,11 +24,7 @@ Redes Sociales:
 * Lectura
 * gatos
 * BTS
-| <!-- -->      | <!-- -->        | <!-- -->      |
-|:-------------:|:---------------:|:-------------:|
-| Row 1         | **algo**        | Cell 3        |
-| Row 2         | *algo2*        | Cell 6        |
-| Row 3         | ~~algo3~~      | Cell 9        |
+
 
 
 ### Experiencia laboral
