@@ -6,6 +6,10 @@
 * [Imágenes](https://github.com/maria-cecilia-c/LTAW-Practicas/wiki/Pr%C3%A1ctica-0#im%C3%A1genes)
 ***
 ## CV
+
+### FOTO DE PERFIL:
+// aquí pondré una fotito
+
 ### DATOS PERSONALES:
 Nombre: María Cecilia Campos Torre
 Edad: 22 años (27/08/2001)
