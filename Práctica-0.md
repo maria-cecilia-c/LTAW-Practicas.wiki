@@ -4,7 +4,7 @@
 * [Enlaces](https://github.com/maria-cecilia-c/LTAW-Practicas/wiki/Pr%C3%A1ctica-0#enlaces)
 * [Licencia](https://github.com/maria-cecilia-c/LTAW-Practicas/wiki/Pr%C3%A1ctica-0#licencia)
 * [Imágenes](https://github.com/maria-cecilia-c/LTAW-Practicas/wiki/Pr%C3%A1ctica-0#im%C3%A1genes)
-
+***
 ## CV
 ### DATOS PERSONALES:
 Nombre: María Cecilia Campos Torre
@@ -34,6 +34,7 @@ Redes Sociales:
 ### Experiencia laboral
 * Desarrolladora de Frontend en prácticas en NTT DATA (10/11/23 - Actualidad)
 
+***
 ## Descripción técnica
 Descripción técnica del equipo utilizado para las prácticas:
 
@@ -51,17 +52,20 @@ Descripción técnica del equipo utilizado para las prácticas:
 - Arquitectura: 64 bits
 
 **Periféricos:**
-- Teclado: Logitech K780
-- Ratón: Logitech MX Master 3
-- Altavoces: Logitech Z623
-- Interfaz de conexión: USB-C para el monitor, USB-A para el teclado y el ratón.
+ - Teclado: Logitech K780
+ - Ratón: Logitech MX Master 3
+ - Altavoces: Logitech Z623
+ - Interfaz de conexión: USB-C para el monitor, USB-A para el teclado y el ratón.
 
+***
 ## Enlaces
 NTT DATA: [Información sobre la empresa ](https://es.nttdata.com/)
+
+***
 ## Licencia
 
 
-
+***
 ## Imágenes
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P0/ratitas.gif?raw=true)
 
