@@ -37,20 +37,20 @@ Redes Sociales:
 ## Descripción técnica
 Descripción técnica del equipo utilizado para las prácticas:
 
-Hardware:
-- Computadora portátil: Dell XPS 15
-  - Procesador: Intel Core i7-9750H
-  - Memoria RAM: 16 GB DDR4
-  - Almacenamiento: SSD de 512 GB
-  - Tarjeta gráfica: NVIDIA GeForce GTX 1650
-- Monitor externo: Dell Ultrasharp U2719D
-- Impresora: HP LaserJet Pro MFP M428fdn
+**Hardware:**
+ - Computadora portátil: Dell XPS 15
+   - Procesador: Intel Core i7-9750H
+   - Memoria RAM: 16 GB DDR4
+   - Almacenamiento: SSD de 512 GB
+   - Tarjeta gráfica: NVIDIA GeForce GTX 1650
+ - Monitor externo: Dell Ultrasharp U2719D
+ - Impresora: HP LaserJet Pro MFP M428fdn
 
-Sistema Operativo:
+**Sistema Operativo:**
 - Windows 10 Pro (versión 21H1)
 - Arquitectura: 64 bits
 
-Periféricos:
+**Periféricos:**
 - Teclado: Logitech K780
 - Ratón: Logitech MX Master 3
 - Altavoces: Logitech Z623
