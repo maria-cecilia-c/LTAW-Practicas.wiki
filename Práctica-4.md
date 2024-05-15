@@ -36,3 +36,5 @@ Una vez iniciado aparecera la siguente ventana:
 
 
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P4/fotitos/chat.png)
+
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P4/fotitos/homserver.png)
