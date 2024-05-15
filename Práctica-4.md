@@ -7,3 +7,9 @@
 * URL a la que se deben conectar los clientes para chatear ✔
 * Mostrar los mensajes que llegan al servidor, del resto de usuarios ✔
 * Botón de pruebas para enviar un mensaje a todos los clientes conectados ✔
+
+
+## Mejoras
+
+* Se añadio la posibilidad de esocger el color del usuario al iniciar sesion
+* Se añadio la funcion de palabras betadas
