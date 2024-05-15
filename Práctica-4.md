@@ -12,7 +12,6 @@
 ## Mejoras
 
 * Se añadio una lista donde aparecen los usuarios de los clientes conectados
-* Se añadio la posibilidad de esocger el color del usuario al iniciar sesion
 * Se añadio la funcion de palabras betadas
 
 
