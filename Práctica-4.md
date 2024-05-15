@@ -13,3 +13,8 @@
 
 * Se añadio la posibilidad de esocger el color del usuario al iniciar sesion
 * Se añadio la funcion de palabras betadas
+
+
+## Funcionamiento
+
+En este apartado se explicara el funcionamiento de la practica, mediante el uso de imagenes y breves explicaciones. 
