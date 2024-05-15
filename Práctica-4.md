@@ -28,3 +28,7 @@ Para poder iniciar la practica 4 se usara el comando `npm start`
 Una vez iniciado aparecera la siguente ventana: 
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P4/fotitos/Captura%20desde%202024-05-15%2016-23-58.png)
 
+
+
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P4/fotitos/login.png)
+
