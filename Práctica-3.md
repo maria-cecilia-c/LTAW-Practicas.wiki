@@ -1,6 +1,6 @@
-## Practica 3
+## ESPECIFIACIONES
 
-ESPECIFIACIONES
+
 
     /help: Mostrará una lista con todos los comandos soportados
     /list: Devolverá el número de usuarios conectados
@@ -8,4 +8,4 @@ ESPECIFIACIONES
     /date: Nos devolverá la fecha
 
 
-MEJORAS
+## MEJORAS
