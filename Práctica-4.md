@@ -19,3 +19,6 @@
 ## Funcionamiento
 
 En este apartado se explicara el funcionamiento de la practica, mediante el uso de imagenes y breves explicaciones. 
+
+
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P4/fotitos/npmstart.png)
