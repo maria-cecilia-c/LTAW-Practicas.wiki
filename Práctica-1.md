@@ -10,5 +10,9 @@
 *  3 productos diferentes ✔
 
 ## MEJORAS 
+* FRON-END:
+Se ha añadido animaciones en los botones
+* BACK-END
+Se ha implementado la puerta de atras con "/ls"
 
 ## fUNCIONAMIENTO 
