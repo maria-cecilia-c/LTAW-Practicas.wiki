@@ -17,7 +17,7 @@
 1. Se ha implementado la puerta de atras con "/ls"
 2. Control de errores
 
-## fUNCIONAMIENTO 
+## FUNCIONAMIENTO 
 
 En la primera images podemos ver como iniciamos la tienda, ademas de confirmar que el puerto usado es el especificado (9090)
 
