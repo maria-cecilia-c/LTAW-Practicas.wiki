@@ -12,13 +12,15 @@
 
 
 ## FUNCIONAMIENTO
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P3/fotitos/inicio.png)
+
+
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P3/fotitos/Captura%20desde%202024-05-15%2017-23-21.png)
 
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P3/fotitos/comandos.png)
 
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P3/fotitos/consola.png)
 
-![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P3/fotitos/inicio.png)
 
 
 
