@@ -11,8 +11,12 @@
 
 ## MEJORAS 
 * FRON-END:
-Se ha añadido animaciones en los botones
+1. Se ha añadido animaciones en los botones
+2. Se han añadido dos paginas, error 404 y mantenimineto
 * BACK-END
-Se ha implementado la puerta de atras con "/ls"
+1. Se ha implementado la puerta de atras con "/ls"
+2. Control de errores
 
 ## fUNCIONAMIENTO 
+
+En la primera images podemos ver como iniciamos la tienda, ademas de confirmar que el puerto usado es el especificado (9090)
