@@ -20,3 +20,14 @@
 ## fUNCIONAMIENTO 
 
 En la primera images podemos ver como iniciamos la tienda, ademas de confirmar que el puerto usado es el especificado (9090)
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P1/fotitos/port9090.png)
+
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P1/fotitos/iniciohmtl.png)
+
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P1/fotitos/gorro%20hmaster.png)
+
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P1/fotitos/error404.png)
+
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P1/fotitos/mantenimineto.png)
+
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P1/fotitos/puertadeatras.png)
