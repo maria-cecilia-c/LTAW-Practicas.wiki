@@ -53,12 +53,16 @@ También se podrá ver el funcionamiento de los comando /help /hello /list /date
 
 
 ### FRON-END:
-
+En la siguiente imagen se puede ver todos los archivos usados para la elaboración de esta práctica, donde se crearon únicamente dos archivos css. Uno de ellos corresponde al login, que es la pantalla principal y el otro es para el chat, donde se realizan los mensajes.
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/P3-archivos.gif)
 
 ### BACK-END:
+En cuanto al BACK se usaron dos archivos JS, el server.js y el cliente.js.
 
 
+
+SERVER.JS
+En esta parte del código es done se encuera 
 ```
 /*
 ===============================================
