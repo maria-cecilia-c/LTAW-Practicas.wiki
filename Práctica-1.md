@@ -1,4 +1,4 @@
-## INTRODUCCION
+## INTRODUCCIÓN
 
 La finalidad de esta practica es el desarrollo de una pagina web, que consta de 3 productos. 
 
