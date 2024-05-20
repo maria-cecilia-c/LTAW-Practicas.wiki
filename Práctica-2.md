@@ -101,10 +101,10 @@ get
 
 
 En cuanto a las funciones usadas se tiene:
-procesarArchivoHTML: Esta función se encarga de procesar un archivo HTML específico, reemplazando ciertos marcadores de posición con información dinámica de un producto específico almacenado en un objeto JSON.
-convert2Dic:Esta función convierte una lista de parámetros en un diccionario (objeto JavaScript), dividiendo cada parámetro por un separador específico.
-checkUser:Esta función verifica si un usuario y contraseña proporcionados coinciden con los almacenados en un objeto JSON de usuarios.
-getCookies:Esta función extrae y convierte las cookies de una solicitud HTTP en un objeto JavaScript.
+* procesarArchivoHTML: Esta función se encarga de procesar un archivo HTML específico, reemplazando ciertos marcadores de posición con información dinámica de un producto específico almacenado en un objeto JSON.
+* convert2Dic:Esta función convierte una lista de parámetros en un diccionario (objeto JavaScript), dividiendo cada parámetro por un separador específico.
+* checkUser:Esta función verifica si un usuario y contraseña proporcionados coinciden con los almacenados en un objeto JSON de usuarios.
+* getCookies:Esta función extrae y convierte las cookies de una solicitud HTTP en un objeto JavaScript.
 ```
 
 /*
