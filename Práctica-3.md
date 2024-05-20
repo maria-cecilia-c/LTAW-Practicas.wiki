@@ -1,5 +1,8 @@
 ## INTRODUCCIÓN
 
+En esta práctica, se desarrolla un chat general accesible desde la web utilizando un servidor backend como intermediario mediante la tecnología WebSocket. Este servidor permite la comunicación en tiempo real entre los usuarios conectados al chat. Además, esta práctica servirá como base para la siguiente etapa, donde se agregará una interfaz de usuario al servidor en la Práctica 4.
+
+
 
 ### ESPECIFICACIONES
 
