@@ -95,7 +95,8 @@ const info4 = document.getElementById("info4");
 const print = document.getElementById("print");
 ```
 
-
+En esta parte del código nos centramos en la interacción entre el proceso de la interfaz de usuario (renderer process) y el proceso principal (main process) 
+Accede a la API de Node.js para mostrar versiones, envía y recibe mensajes entre procesos, y actualiza la interfaz de usuario con información recibida del proceso principal, como mensajes de clientes, URL de servidor, y lista de usuarios conectados.
 ```
 //-- Acceder a la API de node para obtener la info
 //-- Sólo es posible si nos han dado permisos desde
