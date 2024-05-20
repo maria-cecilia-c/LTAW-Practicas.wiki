@@ -64,7 +64,8 @@ BUSCADOR
 
 ### DOCUMENTACIÓN TECNICA
 
-Para el buscador, se leen los nombres de los productos de JSON a un array
+Para el funcionamiento del buscador se implementaron las siguientes lineas de código:
+Se encarga de leer los nombres de los productos del JSON y añadirlos a un array
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/JSONP2.png)
 
 server
