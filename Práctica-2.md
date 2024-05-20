@@ -59,3 +59,8 @@ COOKIES
 En el siguiente GIF se podrá ver el funcionamiento del buscador.
 BUSCADOR
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/buscador.gif)
+
+
+
+### DOCUMENTACIÓN TECNICA
+
