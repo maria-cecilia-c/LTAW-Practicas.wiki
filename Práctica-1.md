@@ -1,9 +1,9 @@
 ## INTRODUCCIÓN
 
-La finalidad de esta practica es el desarrollo de una pagina web, que consta de 3 productos. 
+La finalidad de esta practica es el desarrollo de una pagina web, que consta de 3 productos.
+La temática escogida para la pagina web fue el de una tienda de gorritos para animales, hechos a mano.
 
-
-Durante la realizacion de esta practica se pidio una serie de especificaciones necesarias, de las cuales se han cumplido todas:
+Durante la realización de esta practica se pidió una serie de especificaciones necesarias, de las cuales se han cumplido todas:
 ### ESPECIFICACIONES
 * utilizar explícitamente los módulos http y fs ✔
 * servidor debe estar en la carpeta P1 con el nombre tienda.js ✔
