@@ -73,10 +73,12 @@ Descripción técnica del equipo utilizado para las prácticas:
 NTT DATA: [Información sobre la empresa ](https://es.nttdata.com/)
 
 ***
-## Licencia
-
-
-***
 ## Imágenes
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P0/ratitas.gif?raw=true)
+***
+## Licencia
+
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P0/licencia.png)
+
+
 
