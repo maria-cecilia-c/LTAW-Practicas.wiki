@@ -38,3 +38,5 @@ Para poder abrir y ejecutar la aplicación, será necesario realizar una serie d
 
 Una vez que ya se ha instalado todo lo necesario y se ha descargado o clonado la carpeta P2, se pondra en la terminal "node tienda.js" para poder iniciar la pagina.
 
+
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/inicioNICK.png)
