@@ -40,3 +40,22 @@ Una vez que ya se ha instalado todo lo necesario y se ha descargado o clonado la
 
 
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/inicioNICK.png)
+
+
+
+LOGIN
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/LOGIN.png)
+
+
+ERROR LOGIN 
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/errorlogin.png)
+
+
+
+COOKIES
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/cookies.png)
+
+
+
+BUSCADOR
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/buscador.gif)
