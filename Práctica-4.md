@@ -47,18 +47,23 @@ En esta imagen vemos una pequeña interacción entre dos clientes (aunque se pue
 
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P4/fotitos/chat.png)
 
+En esta otra se puede ver el HOMECHAT, donde aparecen los 3 ultimo mensajes.
+
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P4/fotitos/homserver.png)
 
 
 
 
-![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/mensajedesdeServidorP4.gif)
 
 
-
-![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/practica4chat.gif)
+En esta otra imagen se muestra como funcionan las palabras vetadas:
 
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/P4-EJEMPLO.gif)
+
+
+
+
+En esta imagen se puede ver el funcionamiento del botón de para poder enviar un mensaje a los clientes:
 
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/P4-HOMECHAT.gif)
 
