@@ -21,6 +21,7 @@ Todas las mejoras realizadas en la practica 1 se han mantenido, en cuento a nuev
 
 * FRON-END:
 1. Se ha creado una pagina de Login
+2. Se ha creado una pagian de error al ingresar el usuario y contraseña
 
 * BACK-END
 1. Para iniciar sesion pide contraseña
