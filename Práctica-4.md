@@ -15,8 +15,7 @@
 * Se añadio la funcion de palabras betadas
 
 
-## Funcionamiento
-
+## MANUAL DE USUARIO
 En este apartado se explicara el funcionamiento de la practica, mediante el uso de imagenes y breves explicaciones. 
 
 
@@ -48,7 +47,14 @@ Una vez iniciado aparecera la siguente ventana:
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/practica4chat.gif)
 
 
+### ESPESIFICACIONES TECNCIAS 
 
+FRONT-END
+
+
+
+
+BACK-END
 INDEX.JS
 ```
 const electron = require('electron');
