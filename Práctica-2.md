@@ -183,3 +183,6 @@ function getCookies(req){
   }
 
 ```
+
+CLIENTE.JS
+Se opto por usar el código proporcionado por el profesor. 
