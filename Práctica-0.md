@@ -8,7 +8,7 @@
 ## CV
 
 ### FOTO DE PERFIL:
-// aquí pondré una fotito
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P0/profileImg.png)
 
 ### DATOS PERSONALES:
 Nombre: María Cecilia Campos Torre
