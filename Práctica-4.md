@@ -58,6 +58,10 @@ En esta imagen vemos una pequeña interacción entre dos clientes (aunque se pue
 
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/practica4chat.gif)
 
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/P4-EJEMPLO.gif)
+
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/P4-HOMECHAT.gif)
+
 
 ### ESPESIFICACIONES TECNCIAS 
 
