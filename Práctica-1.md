@@ -32,10 +32,10 @@ Para poder abrir y ejecutar la aplicación, será necesario realizar una serie d
 
 1. Instalacion de Node.js. Puedes usar este enlace: [https://nodejs.org/es](node.js)
 2. Descarga la carpeta "P1" del repositorio en tu ordenador. Luego, abre una terminal en esa carpeta y ejecuta el comando "node tienda.js". Esto iniciará el servidor.
-3. Por último, puedes acceder a la aplicación introduciendo en cualquier navegador la URL: http://localhost:9000/
+3. Por último, puedes acceder a la aplicación introduciendo en cualquier navegador la URL: http://localhost:9090/
 
 
-Una vez que ya se ha instalado todo lo necesariop y se ha descargado o clonado la carpeta P1, se pondra en la terminal "node tienda.js" para poder iniciar la pagina.
+Una vez que ya se ha instalado todo lo necesario y se ha descargado o clonado la carpeta P1, se pondra en la terminal "node tienda.js" para poder iniciar la pagina.
 En la primera imagen podemos confirmar que el puerto usado es el especificado (9090)
 
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P1/fotitos/port9090.png)
