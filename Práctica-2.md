@@ -44,16 +44,19 @@ La siguiente imagen muestra la pagina de inicio, como se puede ver al lado del b
 
 Esta otra iamagen muestra la pagina del Login, donde será necesario poner el nombre de usuario y contraseña. 
 Los usuarios asignados para esta prueba son: root y JK, los dos tienen la misma contraseña, que es 1234.
+
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/LOGIN.png)
 
 Si se ingresa mal el usuario o contraseña saldrá la siguiente pagina de error, que nos dará la opción de volver a intentar iniciar sesión o volver a la pagina de inicio
 ERROR LOGIN 
+
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/errorlogin.png)
 
 
 Si se ha iniciado la sesión correctamente podremos ver como el "nick" ha cambiando, apareciendo ahora el nombre del usuario.
 Además se ha abierto el apartado de inspección para poder ver la cookie creada.
 COOKIES
+
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/cookies.png)
 
 En el siguiente GIF se podrá ver el funcionamiento del buscador.
@@ -65,7 +68,8 @@ BUSCADOR
 ### DOCUMENTACIÓN TECNICA
 
 Para el funcionamiento del buscador se implementaron las siguientes lineas de código:
-Se encarga de leer los nombres de los productos del JSON y añadirlos a un array
+Se encarga de leer los nombres de los productos del JSON y añadirlos a un array.
+
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/JSONP2.png)
 
 
@@ -73,7 +77,8 @@ Se encarga de leer los nombres de los productos del JSON y añadirlos a un array
 
 Esta parte del código se centra en crear un servidor HTTP que maneja las solicitudes entrantes y envía archivos estáticos en respuesta. 
 En cuanto al switch se utiliza para determinar el tipo de contenido (MIME type) del archivo solicitado basado en su extensión. Esto es crucial para que el navegador pueda interpretar y manejar correctamente el archivo que recibe del servidor.
-server
+server.
+
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/SERVER.png)
 
 
@@ -81,6 +86,7 @@ server
 En esta parte se maneja las solicitudes POST a la ruta /procesar, que ocurren cuando un usuario intenta iniciar sesión en el sistema.
 El servidor escucha los datos de la solicitud, que generalmente incluyen el nombre de usuario y la contraseña enviados desde el formulario de inicio de sesión.
 Si las credenciales son válidas se establece una cookie para el nombre de usuario, para despues redirige al usuario a la página de la tienda (/tienda.html).
+
 post
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/post.png)
 
