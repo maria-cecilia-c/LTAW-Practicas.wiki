@@ -68,6 +68,11 @@ Para el funcionamiento del buscador se implementaron las siguientes lineas de c�
 Se encarga de leer los nombres de los productos del JSON y añadirlos a un array
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/JSONP2.png)
 
+
+
+
+Esta parte del código se centra en crear un servidor HTTP que maneja las solicitudes entrantes y envía archivos estáticos en respuesta. 
+En cuanto al switch se utiliza para determinar el tipo de contenido (MIME type) del archivo solicitado basado en su extensión. Esto es crucial para que el navegador pueda interpretar y manejar correctamente el archivo que recibe del servidor.
 server
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/SERVER.png)
 post
