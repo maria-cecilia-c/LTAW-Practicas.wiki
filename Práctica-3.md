@@ -34,7 +34,7 @@ Para poder probar la práctica serán necesarias una serie de instalaciones.
 
 * Abre el servidor, esto lo puedes hacer escribiendo en la terminal "npm start".
 
-* Por último, puedes acceder a la aplicación introduciendo en cualquier navegador la URL: http://localhost:9000/
+* Por último, puedes acceder a la aplicación introduciendo en cualquier navegador la URL: http://localhost:9090/
 
 
 
