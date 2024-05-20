@@ -29,14 +29,21 @@ Redes Sociales:
 * gatos
 * BTS
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
 
 
 ### Experiencia laboral
 * Desarrolladora de Frontend en prácticas en NTT DATA (10/11/23 - Actualidad)
+
+
+### Conocimientos
+| lenguajes de programacion  | nivel |
+| ------------- | ------------- |
+| FreePascal | intermedio  |
+| python  | intermedio |
+| TypeScript  | intermedio-avanzado |
+| JavaScript  | intermedio |
+
+
 
 ***
 ## Descripción técnica
