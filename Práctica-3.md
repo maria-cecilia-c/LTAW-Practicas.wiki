@@ -69,7 +69,11 @@ const server = http.Server(app);
 //-- Crear el servidor de websockets, asociado al servidor http
 const io = socket(server);
 
+```
+###Gestión de Sockets IO
+Cuando se establece una conexión, se muestra un mensaje en la consola, se incrementa el contador de usuarios conectados, y se obtiene el nombre de usuario y color seleccionado desde la URL.
 
+```
 
 /*
 ===============================================
@@ -125,6 +129,9 @@ console.log("Escuchando en puerto: " + PUERTO);
 
 
 ```
+En cuanto a las funciones:
+comandosEspeciales:Esta función maneja los comandos especiales recibidos a través del chat, como /help, /list, /hello, y /date. Depende del comando recibido, se realizan diferentes acciones, como enviar mensajes específicos al usuario, mostrar el número de usuarios conectados, o mostrar la fecha y hora actual.
+getDate: Esta función devuelve la fecha y hora actual en un formato específico.
 
 
 ```
@@ -175,5 +182,31 @@ function getDate(){
   return fechaHora
 }
 
+
+```
+
+CLIENTE.JS
+
+```
+//-- Elementos del interfaz
+const display = document.getElementById("display");
+const msg_entry = document.getElementById("msg_entry");
+
+//-- Crear un websocket. Se establece la conexión con el servidor
+const socket = io();
+
+
+socket.on("message", (msg)=>{ // msg = nick:mensaje
+  display.innerHTML += '<p style="color:black">' + msg + '</p>';
+});
+
+//-- Al apretar el botón se envía un mensaje al servidor
+msg_entry.onchange = () => {
+  if (msg_entry.value)
+    socket.send(msg_entry.value);
+  
+  //-- Borrar el mensaje actual
+  msg_entry.value = "";
+}
 
 ```
