@@ -64,6 +64,18 @@ BUSCADOR
 
 ### DOCUMENTACIÓN TECNICA
 
+Para el buscador, se leen los nombres de los productos de JSON a un array
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/JSONP2.png)
+
+server
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/SERVER.png)
+post
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/post.png)
+
+get
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/codigoGET.gif)
+
+
 ```
 
 /*
