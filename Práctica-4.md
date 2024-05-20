@@ -178,8 +178,7 @@ const fs = require('fs');
 const data = fs.readFileSync('palabrasVetadas.json', 'utf8');
 const palabrasVetadas = JSON.parse(data).palabrasVetadas;
 ```
-
-
+En esta parte una vez que Electron está listo, crea una ventana principal de la aplicación y un servidor HTTP que escucha en el puerto 9090. También gestiona la conexión y desconexión de usuarios, envía mensajes entre clientes y procesa comandos especiales como /help, /list, /hello y /date, verificando además la presencia de palabras prohibidas en los mensajes. Además, sincroniza la información de usuarios conectados y URL del servidor con la interfaz de usuario.
 
 ```
 
