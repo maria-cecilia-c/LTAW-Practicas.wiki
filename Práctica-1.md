@@ -37,13 +37,13 @@ Una vez que ya se ha instalado todo lo necesario y se ha descargado o clonado la
 
 
 En la primera imagen podemos confirmar que el puerto usado es el especificado (9090)
-
-![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/animacionbotonesP1.gif)
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P1/fotitos/port9090.png)
 
 
 Una vez iniciada la practica 1, la primera pagina que se vera es "tienda.html"
 
-![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P1/fotitos/iniciohmtl.png)
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/animacionbotonesP1.gif)
+
 
 Si le damos al boton del primer articulo podemos ver una pequeña descripcion del producto, ademas de tener el boton de compra
 
