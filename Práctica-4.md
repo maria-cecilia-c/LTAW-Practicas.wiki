@@ -37,3 +37,280 @@ Una vez iniciado aparecera la siguente ventana:
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P4/fotitos/chat.png)
 
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P4/fotitos/homserver.png)
+
+
+
+
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/mensajedesdeServidorP4.gif)
+
+
+
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/practica4chat.gif)
+
+
+
+INDEX.JS
+```
+const electron = require('electron');
+const ip = require('ip');
+
+console.log("Hola desde el proceso de la web...");
+
+//-- Obtener elementos de la interfaz
+const btn_test = document.getElementById("btn_test");
+const display = document.getElementById("display");
+const info1 = document.getElementById("info1");
+const info2 = document.getElementById("info2");
+const info3 = document.getElementById("info3");
+const info4 = document.getElementById("info4");
+const print = document.getElementById("print");
+
+//-- Acceder a la API de node para obtener la info
+//-- Sólo es posible si nos han dado permisos desde
+//-- el proceso princpal
+info1.textContent = process.version;
+info2.textContent = process.versions.chrome;
+info3.textContent = process.versions.electron;
+
+let msgservidor = false;
+const lastMessages = [];
+
+btn_test.onclick = () => {
+    //display.innerHTML += "mensaje enviado a los clientes! ";
+    //-- Enviar mensaje al proceso principal, le pones el nombre de test 
+    electron.ipcRenderer.invoke('test', "HOLIS desde el servidor");
+    msgservidor = true
+    console.log(msgservidor)
+}
+
+if (msgservidor = true) {
+    display.innerHTML += "mensaje enviado a los clientes! ";
+} 
+
+//-- Mensaje recibido del proceso MAIN
+ electron.ipcRenderer.on('mensajeClientes', (event, message) => {
+    const msgclientes = document.getElementById("msgClient") ;
+    lastMessages.push(message);
+    if (lastMessages.length > 3) {
+        lastMessages.shift(); 
+    }
+    msgclientes.innerHTML = "";
+    lastMessages.forEach(msg => {
+        msgclientes.innerHTML += msg + "<br>";
+    });
+  
+
+ });
+ electron.ipcRenderer.on('infoUrl' , (event,message) => {
+    const url = "http://" + ip.address() + ":" + message;
+    info4.textContent = url;
+    
+})
+
+//lista de usuarios conectados
+electron.ipcRenderer.on('UsuariosConect' , (event,message) => {
+    const listaUsers = document.getElementById("usersConNum") ;
+    listaUsers.textContent = message.length
+
+    const users = document.getElementById("user1") ;
+    users.textContent = message[0]
+    const users2 = document.getElementById("user2") ;
+    users2.textContent = message[1]
+    const users3 = document.getElementById("user3") ;
+    users3.textContent = message[2]
+    const users4 = document.getElementById("user4") ;
+    users4.textContent = message[3]
+    
+})
+```
+
+
+
+
+
+
+MAIN.JS
+//-- Cargar el módulo de electron
+const electron = require('electron');
+const socket = require('socket.io');
+const http = require('http');
+const express = require('express');
+const fs = require('fs');
+
+const data = fs.readFileSync('palabrasBetadas.json', 'utf8');
+const palabrasBetadas = JSON.parse(data).palabrasBetadas;
+
+console.log("Arrancando electron...");
+
+//-- Variable para acceder a la ventana principal
+//-- Se pone aquí para que sea global al módulo principal
+let win = null;
+let clients = []
+//-- Punto de entrada. En cuanto electron está listo,
+//-- ejecuta esta función
+electron.app.on('ready', () => {
+    console.log("Evento Ready!");
+
+   
+    //--------------CHAT
+    const PUERTO = 9090;
+
+
+    let UsuariosConectados = 0;   
+
+    const app = express();
+
+    const server = http.Server(app);
+    const io = socket(server);
+    //-- biblioteca socket.io para el cliente
+    app.use('/', express.static(__dirname +'/'));   
+
+    //-- El directorio publico contiene ficheros estáticos
+    app.use(express.static('public'));
+
+    io.on('connect', (socket) => {
+     
+      console.log('** NUEVA CONEXIÓN **'.yellow);
+      io.send('Nueva conexión');
+      UsuariosConectados = UsuariosConectados + 1;
+      // Obtener la URL actual del socket
+      const url = socket.handshake.headers.referer;
+      console.log('URL actual:', url);
+    
+      // Parsear la URL para obtener el valor del parámetro username
+      const urlParams = new URLSearchParams(new URL(url).search);
+      const username = urlParams.get('username');
+      console.log('Nombre de usuario:', username);
+      clients.push(username)
+      win.webContents.send('UsuariosConect' ,clients)
+     
+      
+      //aqui teno el color seleccionado por el usuario
+      const color = urlParams.get('color');
+      console.log('Color seleccionado:', color);
+    
+    
+      //-- Evento de desconexión
+      socket.on('disconnect', function(){
+        UsuariosConectados = UsuariosConectados - 1;
+        console.log('** CONEXIÓN TERMINADA **'.yellow);
+        io.send('CONEXIÓN TERMINADA ');
+        clients = clients.filter(item => item != username)
+        clients.push(username)
+        win.webContents.send('UsuariosConect' ,clients)
+
+      });  
+    
+      //-- Mensaje recibido: Reenviarlo a todos los clientes conectados
+      socket.on("message", (msg)=> {
+       //el msg es solo mensaje, en la terminal
+        console.log("Mensaje Recibido!"+ username.green +': ' + msg.blue);
+        win.webContents.send('mensajeClientes' ,msg)
+        comandosEspeciales(msg,socket,UsuariosConectados, username, color)
+      });
+
+      //'usersCon' es el nombre del evento o mensaje que se está enviando y el clients es la info
+    });
+    //-- Lanzar el servidor HTTP
+    //-- ¡Que empiecen los juegos de los WebSockets!
+    server.listen(PUERTO);
+    console.log("Escuchando en puerto: " + PUERTO);
+    //------------------------------
+
+
+    //-- Crear la ventana principal de nuestra aplicación
+    win = new electron.BrowserWindow({
+        width: 600,   //-- Anchura 
+        height: 600,  //-- Altura
+
+        //-- Permitir que la ventana tenga ACCESO AL SISTEMA
+        webPreferences: {
+          nodeIntegration: true,
+          contextIsolation: false
+        }
+    });
+
+     win.on('ready-to-show', () => { //Esta parte del código se activa cuando la ventana de la aplicación está lista para mostrarse.
+       win.webContents.send('UsuariosConect' ,clients) //Envía un mensaje llamado 'usersCon' junto con la información contenida en la variable clients al proceso de renderizado de la ventana. 
+       win.webContents.send('infoUrl' , PUERTO)
+     })
+
+   
+
+  win.loadFile("main.html");
+
+  win.on('ready-to-show', () => {
+    win.webContents.send('print', "MENSAJE ENVIADO DESDE PROCESO MAIN");
+  });
+
+ 
+  win.webContents.send('print', "MENSAJE ENVIADO DESDE PROCESO MAIN");
+
+
+
+//funciones 
+
+function comandosEspeciales(comand, socket, UsuariosConectados, username, color){ 
+
+  switch(comand){
+
+      case "/help":
+          socket.emit("message" ,("Los comandos soportados son /help /list /hello /date"))
+          return;
+
+      case "/list":
+          socket.emit("message", ("Número de usuarios conectados: " + UsuariosConectados));
+          return;
+          
+      case "/hello":
+          socket.emit("message" , ("Recuerda: Vida antes que muerte, fuerza antes que debilidad y viaje antes que destino"));
+          return;
+
+      case "/date":
+          socket.emit("message" , (getDate()))
+          break;
+
+          default:
+            // Verificar si el comando contiene palabras betadas
+            for (let palabra of palabrasBetadas) {
+                if (comand.includes(palabra)) {
+                    socket.emit("message", "Eso no está permitido");
+                    return;
+                }
+            }
+
+            io.send('<span style="color:' + color + '">' + username + '</span>: ' + comand);
+
+            return;
+}
+}
+
+
+function getDate(){
+  const fechaActual = new Date();
+  const dia = fechaActual.getDate().toString().padStart(2, '0');
+  const mes = (fechaActual.getMonth() + 1).toString().padStart(2, '0');
+  const anio = fechaActual.getFullYear();
+  const hora = fechaActual.getHours().toString().padStart(2, '0');
+  const minutos = fechaActual.getMinutes().toString().padStart(2, '0');
+  const segundos = fechaActual.getSeconds().toString().padStart(2, '0');
+
+  const fechaHora = `Es el dia: ${dia}/${mes}/${anio} , a las ${hora}:${minutos} y ${segundos} segundos`;
+  return fechaHora
+}
+
+
+//-- Esperar a recibir los mensajes de botón apretado (Test) del proceso de 
+//-- renderizado. Al recibirlos se escribe una cadena en la consola
+electron.ipcMain.handle('test', (event, msg) => {
+  console.log("-> Mensaje: " + msg);
+  io.emit('message', msg)
+});
+
+});
+
+
+
+
+
+
