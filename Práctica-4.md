@@ -163,6 +163,8 @@ electron.ipcRenderer.on('UsuariosConect' , (event,message) => {
 
 
 MAIN.JS
+
+El código carga los módulos de electron, socket.io, http, express y fs. Luego, lee un archivo JSON llamado palabrasVetadas.json y convierte su contenido en un objeto JavaScript, almacenando una lista de palabras prohibidas en la variable palabrasVetadas.
 ```
 
 
@@ -173,8 +175,8 @@ const http = require('http');
 const express = require('express');
 const fs = require('fs');
 
-const data = fs.readFileSync('palabrasBetadas.json', 'utf8');
-const palabrasBetadas = JSON.parse(data).palabrasBetadas;
+const data = fs.readFileSync('palabrasVetadas.json', 'utf8');
+const palabrasVetadas = JSON.parse(data).palabrasVetadas;
 ```
 
 
