@@ -15,13 +15,27 @@ En esta práctica, se desarrolla un chat general accesible desde la web utilizan
 
 
 ## MEJORAS
-* FRON-END:los usuarios puden elegir el nick a usar y el color que se les asignara
-* BACK-END:Cada vez que llega un mensaje se emite un audio.
+* FRON-END:los usuarios pueden elegir su nick y el color que se les asignará
+* BACK-END:Cada vez que llega un mensaje se escucha la notificación.
+
+
 
 
 
 
 ## MANUAL DE USUARRIO 
+Para poder probar la práctica serán necesarias una serie de instalaciones.
+
+* Instalación de Node.js en tu ordenador,se puede hacer a través del siguiente [enlace](https://nodejs.org/es)
+
+* Descarga la carpeta P3 del repositorio en local e instala la aplicación junto a **todas sus dependencias**. Para ello, abre una terminal en el directorio de la carpeta y escribe "**npm i**".
+
+* Abre el servidor, esto lo puedes hacer escribiendo en la terminal "npm start".
+
+* Por último, puedes acceder a la aplicación introduciendo en cualquier navegador la URL: http://localhost:9000/
+
+
+
 Una vez iniciada la practica se vera la siguiente pagina, donde podran poner su nick y elegir un color:
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/P3-inicioNICK.gif)
 
