@@ -28,18 +28,22 @@ Para poder probar la práctica serán necesarias una serie de instalaciones.
 * Por último, puedes acceder a la aplicación introduciendo en cualquier navegador la URL: http://localhost:9090/
 
 
+Una vez descargado e instalada todas las dependencias se usará el comando 'ppm start' para poder iniciar la pagina, como se enseña en la siguiente imagen.
 
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P4/fotitos/npmstart.png)
 
-Una vez iniciado aparecera la siguente ventana: 
+Una vez iniciado aparecera la siguente ventana, que es el Home chat del server, donde veremos información de las versiones, el numero de usuarios conectados y sus nombres, además contará con la dirección IP para poder acceder al chat y los último 3 mensajes enviados. 
+
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P4/fotitos/Captura%20desde%202024-05-15%2016-23-58.png)
 
 
+En cuanto al chat deberemos poner la URL en cualquier navegador, y veremos la siguiente pantalla, que es la misma de la práctica 3.
+El usuario podrá elegir su nick y un color.
 
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P4/fotitos/login.png)
 
 
-
+En esta imagen vemos una pequeña interacción entre dos clientes (aunque se pueden conectar más).
 
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P4/fotitos/chat.png)
 
