@@ -16,11 +16,19 @@
 
 
 ## MANUAL DE USUARIO
-En este apartado se explicara el funcionamiento de la practica, mediante el uso de imagenes y breves explicaciones. 
+
+Para poder probar la práctica serán necesarias una serie de instalaciones.
+
+* Instalación de Node.js en tu ordenador,se puede hacer a través del siguiente [enlace](https://nodejs.org/es)
+
+* Descarga la carpeta P3 del repositorio en local e instala la aplicación junto a **todas sus dependencias**. Para ello, abre una terminal en el directorio de la carpeta y escribe "**npm i**".
+
+* Abre el servidor, esto lo puedes hacer escribiendo en la terminal "npm start".
+
+* Por último, puedes acceder a la aplicación introduciendo en cualquier navegador la URL: http://localhost:9090/
 
 
 
-Para poder iniciar la practica 4 se usara el comando `npm start`
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P4/fotitos/npmstart.png)
 
 Una vez iniciado aparecera la siguente ventana: 
