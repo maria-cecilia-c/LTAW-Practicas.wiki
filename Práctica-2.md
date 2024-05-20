@@ -8,7 +8,6 @@ Durante la realizacion de esta practica se pidio una serie de especificaciones n
 ## ESPECIFICACIONES
 
 * Base de datos en fichero JSON ✔
-* Front-end ✔
 * Usuarios ✔
 * Login ✔
 * Carrito de la compra ✖
@@ -17,14 +16,14 @@ Durante la realizacion de esta practica se pidio una serie de especificaciones n
 
 
 ## Mejoras
-Todas las mejoras realizadas en la practica 1 se han mantenido, en cuento a nuevas mejoras son las siguientes:
+Todas las mejoras realizadas en la practica 1 se han mantenido, en cuanto a nuevas mejoras son las siguientes:
 
 * FRON-END:
-1. Se ha creado una pagina de Login
-2. Se ha creado una pagian de error al ingresar el usuario y contraseña
+1. Se ha creado una pagina de Login.
+2. Se ha creado una pagina de error al ingresar mal el usuario o contraseña.
 
 * BACK-END
-1. Para iniciar sesion pide contraseña
+1. Para iniciar sesion se pide contraseña
 
 
 
@@ -38,24 +37,25 @@ Para poder abrir y ejecutar la aplicación, será necesario realizar una serie d
 
 Una vez que ya se ha instalado todo lo necesario y se ha descargado o clonado la carpeta P2, se pondra en la terminal "node tienda.js" para poder iniciar la pagina.
 
+La siguiente imagen muestra la pagina de inicio, como se puede ver al lado del botón login aparece una palabra "nick". Esta palabra será sustituida al iniciar sesión por el nombre del usuario.
 
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/inicioNICK.png)
 
 
-
-LOGIN
+Esta otra iamagen muestra la pagina del Login, donde será necesario poner el nombre de usuario y contraseña. 
+Los usuarios asignados para esta prueba son: root y JK, los dos tienen la misma contraseña, que es 1234.
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/LOGIN.png)
 
-
+Si se ingresa mal el usuario o contraseña saldrá la siguiente pagina de error, que nos dará la opción de volver a intentar iniciar sesión o volver a la pagina de inicio
 ERROR LOGIN 
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/errorlogin.png)
 
 
-
+Si se ha iniciado la sesión correctamente podremos ver como el "nick" ha cambiando, apareciendo ahora el nombre del usuario.
+Además se ha abierto el apartado de inspección para poder ver la cookie creada.
 COOKIES
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/cookies.png)
 
-
-
+En el siguiente GIF se podrá ver el funcionamiento del buscador.
 BUSCADOR
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/buscador.gif)
