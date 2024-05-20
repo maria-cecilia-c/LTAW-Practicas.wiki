@@ -16,7 +16,7 @@ En esta práctica, se desarrolla un chat general accesible desde la web utilizan
 
 ## MEJORAS
 * FRON-END:los usuarios puden elegir el nick a usar y el color que se les asignara
-* BACK-END:
+* BACK-END:Cada vez que llega un mensaje se emite un audio.
 
 
 
