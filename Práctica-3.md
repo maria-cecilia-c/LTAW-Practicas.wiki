@@ -40,3 +40,58 @@ Si emplezamos a poner los comandos, solo le aperecen al cliente que lo ha solici
 
 
 ### BACK-END:
+
+
+
+
+
+```
+/*
+===============================================
+               funciones
+===============================================
+*/
+function comandosEspeciales(comand, socket, UsuariosConectados, username, color){ 
+
+  switch(comand){
+
+      case "/help":
+          socket.emit("message" ,("Los comandos soportados son /help /list /hello /date"))
+          return;
+
+      case "/list":
+          socket.emit("message", ("Número de usuarios conectados: " + UsuariosConectados));
+          return;
+          
+      case "/hello":
+          socket.emit("message" , ("Recuerda: Vida antes que muerte, fuerza antes que debeilidad y viaje antes que destino"));
+          return;
+
+      case "/date":
+          socket.emit("message" , (getDate()))
+          break;
+
+      default:
+        
+        io.send('<span style="color:' + color + '">' + username + '</span>: ' + comand);
+
+        return;
+}
+}
+
+
+function getDate(){
+  const fechaActual = new Date();
+  const dia = fechaActual.getDate().toString().padStart(2, '0');
+  const mes = (fechaActual.getMonth() + 1).toString().padStart(2, '0');
+  const anio = fechaActual.getFullYear();
+  const hora = fechaActual.getHours().toString().padStart(2, '0');
+  const minutos = fechaActual.getMinutes().toString().padStart(2, '0');
+  const segundos = fechaActual.getSeconds().toString().padStart(2, '0');
+
+  const fechaHora = `Es el dia: ${dia}/${mes}/${anio} , a las ${hora}:${minutos} y ${segundos} segundos`;
+  return fechaHora
+}
+
+
+```
