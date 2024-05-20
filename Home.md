@@ -7,7 +7,6 @@ Aquí voy a documentar todas las prácticas que realice en la asignatura LTAW.
 * [Práctica 2]( https://github.com/maria-cecilia-c/LTAW-Practicas/wiki/Pr%C3%A1ctica-2)
 * [Práctica 3]( https://github.com/maria-cecilia-c/LTAW-Practicas/wiki/Pr%C3%A1ctica-3)
 * [Práctica 4]( https://github.com/maria-cecilia-c/LTAW-Practicas/wiki/Pr%C3%A1ctica-4)
-* Práctica 5
 
 ## POR HACER:
 *  Portada o cabecera general (para saber en qué lugar de la wiki estamos)
