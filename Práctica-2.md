@@ -64,3 +64,110 @@ BUSCADOR
 
 ### DOCUMENTACIÓN TECNICA
 
+```
+
+/*
+===============================================
+               FUNCIONES
+===============================================
+*/
+
+
+function procesarArchivoHTML(nombreArchivo, posicionProducto, DATAJSON) {
+    // Lee el archivo HTML correspondiente
+    fs.readFile(nombreArchivo, 'utf8', (err, data) => {
+        if (err) {
+            return console.error('Error al leer el archivo HTML:', err);
+        }
+        
+        // Verifica que la posición del producto sea válida
+        if (posicionProducto < DATAJSON.productos.length) {
+            // Obtiene el nombre y la descripción del producto en la posición especificada
+            const producto = DATAJSON.productos[posicionProducto];
+            const nombreProducto = producto.nombre;
+            const descripcionProducto = producto.descripcion;
+            const precioProducto = producto.precio;
+
+
+            // Realiza el reemplazo del nombre y la descripción del producto en el HTML
+            let nuevoContenido = data.replace("Nombre_Gorro", nombreProducto);
+            nuevoContenido = nuevoContenido.replace("HTML_descrip", descripcionProducto);
+            nuevoContenido = nuevoContenido.replace("HTML_precio", precioProducto);
+
+
+            // Guarda los cambios en el archivo HTML
+            fs.writeFile(nombreArchivo, nuevoContenido, 'utf8', (err) => {
+                if (err) {
+                    return console.error('Error al escribir el archivo HTML:', err);
+                }
+                console.log(`El reemplazo en ${nombreArchivo} se ha realizado con éxito.`);
+            });
+        } else {
+            console.error(`La posición ${posicionProducto} está fuera del rango de productos.`);
+        }
+
+        //
+        if (posicionProducto < DATAJSON.nombres.length) {
+            // Obtiene el nombre y la descripción del producto en la posición especificada
+            const nombres = DATAJSON.nombres[posicionProducto];
+            const nombreUser = nombres.nombre;
+        
+            // Realiza el reemplazo del nombre y la descripción del producto en el HTML
+            let nuevoContenido = data.replace("nick", nombreUser);
+
+            // Guarda los cambios en el archivo HTML
+            fs.writeFile(nombreArchivo, nuevoContenido, 'utf8', (err) => {
+                if (err) {
+                    return console.error('Error al escribir el archivo HTML:', err);
+                }
+                console.log(`El reemplazo en ${nombreArchivo} se ha realizado con éxito.`);
+            });
+        } else {
+            console.error(`La posición ${posicionProducto} está fuera del rango de productos.`);
+        }
+    });
+}
+
+
+
+
+
+function convert2Dic(params , split){
+
+    const dict = {};
+    for (let i = 0; i < params.length; i++){
+      param = params[i].split(split)
+      dict[param[0]] = param[1];
+    }
+    return dict
+}
+  
+
+//metemos en la función el usuario, contraseña, y el Json donte tenemos los usuarios
+function checkUser(usuario,password,DATAJSON){
+  found = false
+  for (let i = 0; i <  DATAJSON.nombres.length; i++){
+
+    if(DATAJSON.nombres[i].usuario == usuario && DATAJSON.nombres[i].password == password ){
+      found = true;
+      break;
+    }
+  }
+  return [found]
+}
+
+  
+  
+function getCookies(req){
+    let cookie = req.headers.cookie
+    if (cookie) {
+      cookie = cookie.replace(/\s/g, "");
+      cookie = cookie.split(";")
+      cookie = convert2Dic(cookie,"=")
+      return cookie
+    }else{
+      return {}
+    }
+  }
+
+```
