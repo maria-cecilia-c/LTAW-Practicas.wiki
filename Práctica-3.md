@@ -6,7 +6,8 @@ En esta práctica, se desarrolla un chat general accesible desde la web utilizan
 
 ### ESPECIFICACIONES
 
-* Aunciará al resto de participantes que se ha conectado alguien nuevo
+* Cada vez que un usuario se conecte al servidor se le enviará un mensaje de bienvenida ✔
+* Aunciará al resto de participantes que se ha conectado alguien nuevo ✔
 * /help: Mostrará una lista con todos los comandos soportados  ✔
 * /list: Devolverá el número de usuarios conectados ✔
 * /hello: El servidor nos devolverá el saludo ✔
