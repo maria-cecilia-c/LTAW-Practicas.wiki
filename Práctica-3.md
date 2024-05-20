@@ -1,4 +1,7 @@
-## ESPECIFIACIONES
+## INTRODUCCIÓN
+
+
+### ESPECIFICACIONES
 
     /help: Mostrará una lista con todos los comandos soportados
     /list: Devolverá el número de usuarios conectados
@@ -7,9 +10,13 @@
 
 
 ## MEJORAS
-* Se añadieron mejoras en el FRONEND, donde los usuarios puden elegir el nick a usar y el color que se les asignara
+* FRON-END:los usuarios puden elegir el nick a usar y el color que se les asignara
+* BACK-END:
 
-## FUNCIONAMIENTO
+
+
+
+## MANUAL DE USUARRIO 
 Una vez iniciada la practica se vera la siguiente pagina, donde podran poner su nick y elegir un color:
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P3/fotitos/inicio.png)
 
@@ -22,4 +29,11 @@ Si emplezamos a poner los comandos, solo le aperecen al cliente que lo ha solici
 
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/P3/fotitos/consola.png)
 
+## DOCUMENTACION TECNICA
 
+
+### FRON-END:
+
+
+
+### BACK-END:
