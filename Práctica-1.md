@@ -81,22 +81,18 @@ En cuento a los archivos de css se han dividido en 3 partes, 404.css que se enca
 
 La unica funcion utilizada es "returnFiles" que se encarga de  de recorrer un directorio y listar sus archivos y subdirectorios en formato HTML. Para cada archivo o subdirectorio encontrado, genera una línea HTML con el nombre del archivo o directorio, agregando indentación para reflejar la estructura del directorio. Si encuentra un subdirectorio, llama recursivamente a sí misma para listar su contenido también. Finalmente, retorna todo el contenido en una única cadena HTML.
 
-`function returnFiles(dir, space = '') {
+```function returnFiles(dir, space = '') {
   let sendText = [];
   const archivos = fs.readdirSync(dir);
-
   archivos.forEach(archivo => {
     const filePath = dir + '/' + archivo;
     const stats = fs.statSync(filePath);
     if (stats.isDirectory()) {
-      // Si es un directorio, llamamos recursivamente a la función y añadimos su contenido con más espacio
       sendText.push(`<p>${space}${archivo}/</p>`);
       sendText.push(returnFiles(filePath, space + '---'));
     } else {
-      // Si es un archivo, simplemente lo añadimos a la lista
       sendText.push(`<p>${space}${archivo}</p>`);
     }
   });
-
-  return sendText.join(''); // Unimos todos los elementos del array en una sola cadena
-}`
+  return sendText.join(''); 
+}```
