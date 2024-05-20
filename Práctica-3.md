@@ -39,12 +39,14 @@ Para poder probar la práctica serán necesarias una serie de instalaciones.
 Cuando ya se haya descargado todo, al iniciar la práctica se verá la siguiente pantalla.
 En esta pantalla el usuario podrá elegir el nick con el que aparecerá en el chat y su color.
 Además se puede ver como aparece el mensaje de bienvenida cuando se conecta el usuario.
+
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/P3-inicioNICK.gif)
 
 
 
 Una vez que tenemos 2 clientes, podemos ver la interacion entre estos dos, ademas aparece el mensaje de nueva conexion cada vez que aparece un usuario nuevo. Este mensaje se envia a todos los usuarios conectados.
 También se podrá ver el funcionamiento de los comando /help /hello /list /date
+
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/P3-pruebaComandos.gif)
 
 
@@ -54,6 +56,7 @@ También se podrá ver el funcionamiento de los comando /help /hello /list /date
 
 ### FRON-END:
 En la siguiente imagen se puede ver todos los archivos usados para la elaboración de esta práctica, donde se crearon únicamente dos archivos css. Uno de ellos corresponde al login, que es la pantalla principal y el otro es para el chat, donde se realizan los mensajes.
+
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/P3-archivos.gif)
 
 ### BACK-END:
