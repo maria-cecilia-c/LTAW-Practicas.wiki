@@ -91,7 +91,10 @@ const info2 = document.getElementById("info2");
 const info3 = document.getElementById("info3");
 const info4 = document.getElementById("info4");
 const print = document.getElementById("print");
+```
 
+
+```
 //-- Acceder a la API de node para obtener la info
 //-- Sólo es posible si nos han dado permisos desde
 //-- el proceso princpal
@@ -169,6 +172,11 @@ const fs = require('fs');
 
 const data = fs.readFileSync('palabrasBetadas.json', 'utf8');
 const palabrasBetadas = JSON.parse(data).palabrasBetadas;
+```
+
+
+
+```
 
 console.log("Arrancando electron...");
 
