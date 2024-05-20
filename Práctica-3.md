@@ -96,7 +96,7 @@ const server = http.Server(app);
 const io = socket(server);
 
 ```
-###Gestión de Sockets IO
+### Gestión de Sockets IO
 Cuando un cliente se conecta al servidor WebSocket, se muestra un mensaje de conexión en la consola del servidor. Se obtiene el nombre de usuario y el color seleccionado del URL. Además, se emite un mensaje de bienvenida al usuario conectado. También se manejan eventos de desconexión y mensajes entrantes.
 
 ```
