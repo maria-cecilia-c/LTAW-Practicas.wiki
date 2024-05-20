@@ -75,6 +75,12 @@ Esta parte del código se centra en crear un servidor HTTP que maneja las solici
 En cuanto al switch se utiliza para determinar el tipo de contenido (MIME type) del archivo solicitado basado en su extensión. Esto es crucial para que el navegador pueda interpretar y manejar correctamente el archivo que recibe del servidor.
 server
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/SERVER.png)
+
+
+
+En esta parte se maneja las solicitudes POST a la ruta /procesar, que ocurren cuando un usuario intenta iniciar sesión en el sistema.
+El servidor escucha los datos de la solicitud, que generalmente incluyen el nombre de usuario y la contraseña enviados desde el formulario de inicio de sesión.
+Si las credenciales son válidas se establece una cookie para el nombre de usuario, para despues redirige al usuario a la página de la tienda (/tienda.html).
 post
 ![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/post.png)
 
