@@ -77,6 +77,8 @@ FRONT-END
 
 BACK-END
 INDEX.JS
+
+En esta parte del código se crea la importación de Módulos, ip y electron, además de la obtención de Elementos de la Interfaz de Usuario
 ```
 const electron = require('electron');
 const ip = require('ip');
