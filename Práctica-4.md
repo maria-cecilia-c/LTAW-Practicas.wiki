@@ -130,6 +130,9 @@ electron.ipcRenderer.on('UsuariosConect' , (event,message) => {
 
 
 MAIN.JS
+```
+
+
 //-- Cargar el módulo de electron
 const electron = require('electron');
 const socket = require('socket.io');
@@ -310,7 +313,7 @@ electron.ipcMain.handle('test', (event, msg) => {
 });
 
 
-
+```
 
 
 
