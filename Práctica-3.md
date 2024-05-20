@@ -62,7 +62,9 @@ En cuanto al BACK se usaron dos archivos JS, el server.js y el cliente.js.
 
 
 SERVER.JS
-En esta parte del código es done se encuera 
+
+### Importaciones 
+Como se puede ver en la primera parte del codigo se importan los módulos necesarios para el funcionamiento del servidor, como socket.io, http, express y colors. 
 ```
 /*
 ===============================================
@@ -92,7 +94,7 @@ const io = socket(server);
 
 ```
 ###Gestión de Sockets IO
-Cuando se establece una conexión, se muestra un mensaje en la consola, se incrementa el contador de usuarios conectados, y se obtiene el nombre de usuario y color seleccionado desde la URL.
+Cuando un cliente se conecta al servidor WebSocket, se muestra un mensaje de conexión en la consola del servidor. Se obtiene el nombre de usuario y el color seleccionado del URL. Además, se emite un mensaje de bienvenida al usuario conectado. También se manejan eventos de desconexión y mensajes entrantes.
 
 ```
 
@@ -150,6 +152,7 @@ console.log("Escuchando en puerto: " + PUERTO);
 
 
 ```
+### Funciones
 En cuanto a las funciones:
 comandosEspeciales:Esta función maneja los comandos especiales recibidos a través del chat, como /help, /list, /hello, y /date. Depende del comando recibido, se realizan diferentes acciones, como enviar mensajes específicos al usuario, mostrar el número de usuarios conectados, o mostrar la fecha y hora actual.
 getDate: Esta función devuelve la fecha y hora actual en un formato específico.
@@ -207,6 +210,11 @@ function getDate(){
 ```
 
 CLIENTE.JS
+Este código es parte de un cliente de chat web y realiza las siguientes acciones: 
+* Obtiene referencias a los elementos HTML del interfaz del usuario, como el área de visualización de mensajes (display) y la entrada de mensaje (msg_entry). 
+* Se crea un websocket y se establece la conexión con el servidor utilizando Socket.IO (io()). Además, se instancia un objeto de audio (Audio) para reproducir un sonido cuando se recibe un mensaje. 
+* Cuando se recibe un mensaje del servidor, este código lo captura y lo agrega al área de visualización de mensajes. También reproduce un sonido para notificar al usuario sobre la llegada de un nuevo mensaje. 
+* Cuando el usuario escribe un mensaje y presiona Enter, se envía el mensaje al servidor a través del websocket. Luego, se borra el contenido del área de entrada de mensaje para permitir al usuario escribir un nuevo mensaje. 
 
 ```
 //-- Elementos del interfaz
