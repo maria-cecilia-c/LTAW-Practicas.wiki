@@ -6,7 +6,7 @@ La finalidad de esta practica es el desarrollo de una pagina web, que consta de 
 
 
 Durante la realizacion de esta practica se pidio una serie de especificaciones necesarias, de las cuales se han cumplido todas:
-## ESPECIFICACIONES
+### ESPECIFICACIONES
 * utilizar explícitamente los módulos http y fs ✔
 * servidor debe estar en la carpeta P1 con el nombre tienda.js ✔
 * El servidor debe escuchar en el puerto 9090 ✔
@@ -14,7 +14,7 @@ Durante la realizacion de esta practica se pidio una serie de especificaciones n
 * 3 productos diferentes ✔
 
 
-## MEJORAS 
+### MEJORAS 
 Se han implementado mejoras significativas en dos áreas clave: el front-end y el back-end. En el front-end se ha mejorado la experiencia del usuario, optimizando la interfaz gráfica, la navegación y la usabilidad general del sistema. 
 Por otro lado, en el back-end, se ha trabajado en mejorar la eficiencia del sistema. 
 
