@@ -35,7 +35,7 @@ Una vez que tenemos 2 clientes, podemos ver la interacion entre estos dos, adema
 
 ### FRON-END:
 
-
+![](https://github.com/maria-cecilia-c/LTAW-Practicas/blob/main/imagenesWIKI/P3-archivos.gif)
 
 ### BACK-END:
 
